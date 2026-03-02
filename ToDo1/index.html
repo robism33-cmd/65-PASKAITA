@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app" aria-label="To-Do aplikacija">
+      <header class="header">
+        <h1 class="title">To-Do List</h1>
+      </header>
+
+      <section class="card">
+        <form id="todoForm" class="add-row" autocomplete="off">
+          <input
+            id="todoInput"
+            class="input"
+            type="text"
+            placeholder="Įrašyk užduotį…"
+            aria-label="Nauja užduotis"
+          />
+          <button id="addBtn" class="btn btn-primary" type="submit">
+            Pridėti
+          </button>
+        </form>
+
+        <div class="toolbar" role="group" aria-label="Filtras">
+          <button class="chip" type="button" data-filter="all">Visi</button>
+          <button class="chip" type="button" data-filter="active">
+            Aktyvūs
+          </button>
+          <button class="chip" type="button" data-filter="done">Atlikti</button>
+
+          <div class="spacer"></div>
+
+          <button
+            id="clearDoneBtn"
+            class="btn btn-ghost"
+            type="button"
+            title="Išvalyti atliktas"
+          >
+            Išvalyti atliktas
+          </button>
+        </div>
+
+        <ul id="todoList" class="list" aria-label="Užduočių sąrašas"></ul>
+
+        <p id="emptyState" class="empty" role="status">Sąrašas tuščias</p>
+
+        <footer class="footer">
+          <span id="stats" class="stats">0</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
